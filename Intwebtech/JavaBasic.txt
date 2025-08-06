@@ -1,0 +1,33 @@
+DLL : -> DLL stands for Dynamic Library 
+1. DLL is a shared Library in Microsoft windows or OS/2 System
+2. DLL can Contain Executable Code (Function) ,data, Resources ,in any combination
+3. A dynamic link library (DLL) is a collection of small programs that larger programs can load when needed to complete specific tasks
+
+**DINAMIC ARRAY** : ArrayList is a part of Collection framework it provide the most significant feature that is "DINAMIC ARRAY"
+Arraylist :-> ArrayList<Integer> set = new ArrayList<>();
+set.add();
+set.get(i);
+
+
+
+int rem,res=0;
+        boolean flag=false;
+
+        do{
+            do{
+            rem=n%10;
+            res=res+(rem*rem);
+            n=n-rem;
+            n=n/10;
+            }while(n!=0);
+            n=res;
+            res=0;
+            if(n==1){
+                flag=true;
+                break;
+            }
+        }while(n!=4);
+        if(flag)
+            return flag;
+        else
+            return flag;
